@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Glo-Cap",
-  "version": "1.0",
+  "version": "1.1.0",
   "description": "Chụp ảnh screenshot từng thẻ trên trang web, hỗ trợ copy và cập nhật.",
+  "homepage_url": "https://github.com/Lazzy-bot/Glo-Cap",
   "permissions": [
     "activeTab",
     "scripting",

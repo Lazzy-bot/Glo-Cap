@@ -1,6 +1,7 @@
+/* SPDX-License-Identifier: MIT */
 /* Target card styling to ensure overlays are positioned correctly */
 .glopic-target {
-  position: relative !important;
+  /* Managed dynamically in content.js to preserve existing layout positioning models */
 }
 
 /* Glassmorphism Overlay Container */
@@ -115,3 +116,37 @@
   padding: 4px !important;
   border-radius: 8px !important;
 }
+
+/* Position overlay container on top-left for dashboard-block to avoid overlap with menu container at top-right */
+.dashboard-block > .glopic-overlay-container {
+  right: auto !important;
+  left: 8px !important;
+}
+
+/* Distinct styling for container-level overlay (blue theme) */
+.glopic-container-overlay {
+  border-color: rgba(24, 144, 255, 0.4) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 10px rgba(24, 144, 255, 0.2) !important;
+}
+.glopic-container-overlay .glopic-btn-copy:hover {
+  color: #1890ff !important;
+  background: rgba(24, 144, 255, 0.1) !important;
+  box-shadow: 0 0 8px rgba(24, 144, 255, 0.2) !important;
+}
+.glopic-container-overlay .glopic-btn-download:hover {
+  color: #1890ff !important;
+  background: rgba(24, 144, 255, 0.1) !important;
+  box-shadow: 0 0 8px rgba(24, 144, 255, 0.2) !important;
+}
+.glopic-container-overlay .glopic-btn-update:hover {
+  color: #1890ff !important;
+  background: rgba(24, 144, 255, 0.1) !important;
+  box-shadow: 0 0 8px rgba(24, 144, 255, 0.2) !important;
+}
+
+/* Instant overlay hiding during native viewport capture (no transition delay) */
+html.glopic-hide-overlays .glopic-overlay-container {
+  display: none !important;
+  transition: none !important;
+}
+
